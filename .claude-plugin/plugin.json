@@ -1,0 +1,30 @@
+{
+  "name": "higher-education",
+  "version": "0.1.0",
+  "description": "End-to-end support for higher education knowledge work — course design, grant writing, scholarly communication, institutional governance, and student-facing workflows. Built for faculty, academic administrators, and research administrators at any institution type.",
+  "author": "community",
+  "license": "Apache-2.0",
+  "roles": [
+    "Faculty",
+    "Department Chair",
+    "Dean / Provost",
+    "Research Administrator",
+    "Academic Advisor"
+  ],
+  "skills": [
+    "skills/course-design",
+    "skills/grant-writing",
+    "skills/scholarly-writing",
+    "skills/governance",
+    "skills/student-communication",
+    "skills/research-administration"
+  ],
+  "commands": [
+    "commands/syllabus.md",
+    "commands/grant-narrative.md",
+    "commands/rec-letter.md",
+    "commands/committee-report.md",
+    "commands/peer-review.md",
+    "commands/grading.md"
+  ]
+}

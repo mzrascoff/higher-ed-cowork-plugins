@@ -1,0 +1,30 @@
+{
+  "mcpServers": {
+    "google-workspace": {
+      "type": "url",
+      "url": "~~google-workspace-mcp~~",
+      "description": "Google Drive, Docs, Gmail, and Calendar. Used for reading/writing course materials, drafts, syllabi, and scheduling."
+    },
+    "microsoft-365": {
+      "type": "url",
+      "url": "~~microsoft-365-mcp~~",
+      "description": "SharePoint, Outlook, and Teams. Used at institutions running Microsoft environments."
+    },
+    "grants-gov": {
+      "type": "url",
+      "url": "~~grants-gov-mcp~~",
+      "description": "Grants.gov and NIH Reporter for funding opportunity search, FOA lookup, and award history."
+    },
+    "lms": {
+      "type": "url",
+      "url": "~~lms-mcp~~",
+      "description": "Learning management system (Canvas, Blackboard, or Moodle). Used to read/write course content, assignments, and grade data.",
+      "notes": "Configure to match your institution's LMS. Canvas MCP endpoint differs from Blackboard."
+    },
+    "academic-databases": {
+      "type": "url",
+      "url": "~~academic-db-mcp~~",
+      "description": "PubMed, JSTOR, Scopus, or institutional library proxy. Used for literature search during grant writing, peer review, and scholarly writing workflows."
+    }
+  }
+}
