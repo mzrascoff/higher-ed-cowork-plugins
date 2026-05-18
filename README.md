@@ -67,15 +67,40 @@ to reduce context overhead.
 
 ## Installation
 
-```bash
-# Add the marketplace
-claude plugin marketplace add community/higher-education-plugins
+### One-click (macOS)
 
-# Install the plugin
-claude plugin install higher-education@higher-education-plugins
+1. Download [`install.command`](./install.command) from this repo.
+2. Double-click it in Finder. Terminal will open and run the installer.
+3. Restart Claude Desktop. The plugin's skills and commands are available in Cowork.
+
+> If macOS blocks the file with *"cannot be opened because it is from an unidentified
+> developer"*, right-click it and choose **Open**, then click **Open** in the dialog.
+> Alternatively: `xattr -d com.apple.quarantine ~/Downloads/install.command`.
+
+### One-line (macOS / Linux)
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/mzrascoff/higher-ed-cowork-plugins/main/install.sh | bash
 ```
 
-Or upload directly from Cowork's plugin panel.
+### From a clone
+
+```bash
+git clone https://github.com/mzrascoff/higher-ed-cowork-plugins.git
+cd higher-ed-cowork-plugins
+./install.command
+```
+
+### Via Claude Code marketplace
+
+```bash
+claude plugin marketplace add mzrascoff/higher-ed-cowork-plugins
+claude plugin install higher-education@higher-ed-cowork-plugins
+```
+
+### Manual / Cowork upload
+
+Or upload the cloned folder directly from Cowork's plugin panel.
 
 ---
 
